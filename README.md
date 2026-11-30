@@ -139,7 +139,7 @@ The Elf-DOS tar program was written by Gaston Williams and is available at [EDOS
 Elf-DOS ZRun3 (Infocom V3 Game Interpreter)
 -------------------------------------------
 ## zrun3
-**Usage:** zrun3 *gamefile*<br/>
+**Usage:** zrun3 *story-file*<br/>
 
 The zrun3 program is an Infocom V3 game interpreter for Elf-DOS that is based on the Elf/OS Infocom V3 game interpreter  [Elf-Zrun3](https://github.com/rileym65/Elf-Zrun3) program written by Mike Riley.
 
@@ -226,7 +226,7 @@ Repository Contents
 * **/tar/**  -- Tar archive files for Elf-DOS utilities.
   * batch.tar - Archive file for Elf-DOS Pixie Video demos.
   * utilities.tar - Archive file for Elf-DOS Utility programs.
-  * other.tar - Archive file for other Elf-DOS programs:`kilo`, `tar` and `zrun3`.
+  * other.tar - Archive file for other Elf-DOS programs, `kilo`, `tar` and `zrun3`.
   * pixie.tar - Archive file for Elf-DOS Pixie Video demos.
 
 
