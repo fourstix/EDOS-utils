@@ -90,6 +90,30 @@ Elf-DOS Help Text Files
 
 These are text files used by the `help` batch file.  The should all be copied to a directory named `/hlp`. To view a file for a command type  `help` followed by the name of the command, for example `help dir` will show the contents of */hlp/dir.txt* and give infomration about the `dir` command.
 
+1861 Pixie Video Demo and Utility Commands
+------------------------------------------
+
+## spaceship
+**Usage:** spaceship *(Press Input /EF4 to exit program.)*<br/>
+Joseph A Weisbecker's Pixie Graphic Demo program modified to
+run under Elf-DOS.
+
+## dma_test
+**Usage:** dma_test *(Press Input /EF4 to exit program.)*<br/>
+Tom Pittman's Video DMA program modified to run under Elf-DOS.
+
+## tvclock
+**Usage:** tvclock *(Press Input /EF4 to exit program.)*<br/>
+Tom Pittman's TV Clock program modified to run under Elf-DOS.
+
+## voff
+**Usage:** voff<br/>
+Turn Pixie Video Off. Output Port 1 twice and Disable interrupts. This command is useful when debugging or writing pixie video programs to turn off a 1861 video display.
+
+Other Elf-DOS Programs
+-----------------------
+Binaries are available for other Elf-DOS programs.  The source files and documentation for these programs are maintained at other GitHub sites noted below.
+
 Elf-DOS Kilo Editor
 --------------------
 ## kilo
@@ -97,8 +121,29 @@ Elf-DOS Kilo Editor
 
 Kilo is a full screen editor for the Elf-DOS. The [Elf/OS kilo](https://github.com/fourstix/Elfos-kilo) editor was written in 1802 Assembly language by Gaston Williams and based loosely on the Kilo editor by Salvatore Sanfilippo aka antirez and the Elfos-Edit editor by Mike Riley.
 
-The kilo editor was ported to Elf-DOS by Tony Hefner and is available at [EDOS-kilo](https://github.com/arhefner/EDOS-kilo).
+The Elf/OS kilo editor was ported to Elf-DOS by Tony Hefner and is available at [EDOS-kilo](https://github.com/arhefner/EDOS-kilo).
 
+Elf-DOS tar
+------------
+## tar
+**Usage:**<br/>
+__List Archive:__ tar -t[v|f] *archive*<br/>
+__Create Archive:__ tar -c[v|f] *archive* \* | [path] | [[file1][file2]...]<br/>
+__Extract Archive:__ tar -x[v|f|] *archive* [path]<br/>
+
+The tar program is a simple archive program for Elf-DOS based on the [microtar](https://github.com/rxi/microtar) lightweight tar library.  The Elf-DOS version of tar can be used to list, create or extract archive files.  The Elf-DOS version of tar ignores sub-directories and does not support recursion.
+
+The Elf-DOS tar program was written by Gaston Williams and is available at [EDOS-tar](https://github.com/fourstix/EDOS-tar).
+
+
+Elf-DOS ZRun3 (Infocom V3 Game Interpreter)
+-------------------------------------------
+## zrun3
+**Usage:** zrun3 *gamefile*<br/>
+
+The zrun3 program is an Infocom V3 game interpreter for Elf-DOS that is based on the Elf/OS Infocom V3 game interpreter  [Elf-Zrun3](https://github.com/rileym65/Elf-Zrun3) program written by Mike Riley.
+
+The Zrun3 program was ported to Elf-DOS by Tony Hefner and is available at [EDOS-zrun3](https://github.com/arhefner/EDOS-zrun3).
 
 STG + Elf-DOS Kernel ROM
 -------------------------
@@ -153,26 +198,6 @@ STG + Elf-DOS Kernel ROM Memory Map
   </tr>
 </table>
 
-1861 Pixie Video Demo and Utility Commands
-------------------------------------------
-
-## spaceship
-**Usage:** spaceship *(Press Input /EF4 to exit program.)*<br/>
-Joseph A Weisbecker's Pixie Graphic Demo program modified to
-run under Elf-DOS.
-
-## dma_test
-**Usage:** dma_test *(Press Input /EF4 to exit program.)*<br/>
-Tom Pittman's Video DMA program modified to run under Elf-DOS.
-
-## tvclock
-**Usage:** tvclock *(Press Input /EF4 to exit program.)*<br/>
-Tom Pittman's TV Clock program modified to run under Elf-DOS.
-
-## voff
-**Usage:** voff<br/>
-Turn Pixie Video Off. Output Port 1 twice and Disable interrupts. This command is useful when debugging or writing pixie video programs to turn off a 1861 video display.
-
 
 Repository Contents
 -------------------
@@ -189,11 +214,21 @@ Repository Contents
 * **/bin/**  -- Binary files for Elf-DOS utilities.
 * **/bin/kilo/**
   * kilo -- Binary file for kilo text editor
+* **/bin/tar/**
+  * tar -- Binary file for tar archive program
+* **/bin/zrun3/**
+  * zrun3 -- Binary file for the Infocom V3 Game Interpreter
 * **/bin/stgEDOS/**
   * stg_edos.hex -- Hex file for STG EDOS ROM.
 * **/bin/pixie/**  -- Binary files for Elf-DOS Pixie Video demos.
 * **/bat/**  -- Batch utility files for Elf-DOS.
 * **/hlp/**  -- Help text files for Elf-DOS help batch utility.
+* **/tar/**  -- Tar archive files for Elf-DOS utilities.
+  * batch.tar - Archive file for Elf-DOS Pixie Video demos.
+  * utilities.tar - Archive file for Elf-DOS Utility programs.
+  * other.tar - Archive file for other Elf-DOS programs:`kilo`, `tar` and `zrun3`.
+  * pixie.tar - Archive file for Elf-DOS Pixie Video demos.
+
 
 License Information
 -------------------
