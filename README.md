@@ -131,7 +131,7 @@ __List Archive:__ tar -t[v|f] *archive*<br/>
 __Create Archive:__ tar -c[v|f] *archive* \* | [path] | [[file1][file2]...]<br/>
 __Extract Archive:__ tar -x[v|f|] *archive* [path]<br/>
 
-The tar program is a simple archive program for Elf-DOS based on the [microtar](https://github.com/rxi/microtar) lightweight tar library.  The Elf-DOS version of tar can be used to list, create or extract archive files.  The Elf-DOS version of tar ignores sub-directories and does not support recursion.
+The tar program is a simple archive program for Elf-DOS based on the [microtar](https://github.com/rxi/microtar) lightweight tar library.  The Elf-DOS version of tar can be used to list, create or extract archive files.  The Elf-DOS version of tar ignores special files, such as sub-directories, hidden files and system files, and does not support recursion.
 
 The Elf-DOS tar program was written by Gaston Williams and is available at [EDOS-tar](https://github.com/fourstix/EDOS-tar).
 
